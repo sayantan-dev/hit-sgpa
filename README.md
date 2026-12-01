@@ -73,11 +73,11 @@ The included Sem 1 and Sem 2 subjects and credits follow the corresponding group
 
 ## Hosting
 
-Repository: https://github.com/REPLACE_WITH_GITHUB_USERNAME/hit-sgpa
+Repository: https://github.com/sayantan-dev/hit-sgpa
 
-GitHub Pages site: https://REPLACE_WITH_GITHUB_USERNAME.github.io/hit-sgpa/
+GitHub Pages site: https://sayantan-dev.github.io/hit-sgpa/
 
-Replace the username placeholders with the GitHub account that owns the new `hit-sgpa` repository after publishing.
+The site is published with GitHub Pages.
 
 ## Source
 
